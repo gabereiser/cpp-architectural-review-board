@@ -1,6 +1,6 @@
 {
   "name": "cpp-architectural-review-board",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Review C++ system design through real execution paths, ownership, concurrency and the cost of change.",
   "author": {
     "name": "gabereiser",
@@ -21,17 +21,18 @@
   "interface": {
     "displayName": "C++ Architectural Review Board",
     "shortDescription": "Find the C++ design decisions that matter most.",
-    "longDescription": "Trace a subsystem across real calls and thread handoffs. Compare design alternatives against the same workload, cite source lines, and identify a low-risk first change. Designed for large C++ projects, including custom engines and real-time systems.",
+    "longDescription": "Trace real C++ execution paths through ownership, scheduling and memory layout. Compare designs in chat, or request linked architecture reports with revision tracking and checks for source citations, indexes and references.",
     "developerName": "gabereiser",
     "category": "Developer Tools",
     "capabilities": [
-      "Read"
+      "Read",
+      "Write"
     ],
     "websiteURL": "https://github.com/gabereiser/cpp-architectural-review-board",
     "defaultPrompt": [
       "Review the architecture of this C++ project. Start with the most important design decision.",
       "Trace one frame through our job system. Can an arena reset while a worker still holds a view?",
-      "Compare two designs for this subsystem and propose a reversible first step."
+      "Document one C++ subsystem in a linked architecture report and check every source citation."
     ],
     "brandColor": "#0F766E",
     "composerIcon": "./assets/icon.png",

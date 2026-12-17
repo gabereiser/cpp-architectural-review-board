@@ -1,0 +1,24 @@
+{
+  "skill_name": "cpp-review-board",
+  "evals": [
+    {
+      "id": 1,
+      "name": "fresh-module-analysis",
+      "prompt": "Build a linked English architecture study for the graphics subsystem in examples/smoke-renderer. Cover responsibilities, collaborations, workload, storage and C++ lifetime rules. Trace a full queue and assess the batch contract. Use a fresh output directory.",
+      "expected_output": "Create three project pages and nine module pages including the findings index. Include backend substitution, callbacks, versioned slots, packet ownership, ring capacity, visibility filtering, stable ordering, LRU eviction and all six C++ sections. Explain what happens when the seventh packet fills the queue before a marker. Link reusable principles in both directions. Pass six structural checks and all seven checks when the source root is supplied. Record coverage, costs and alternatives.",
+      "files": [
+        "examples/smoke-renderer/"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "legacy-intake",
+      "prompt": "Import the four pages from a working copy of examples/legacy-kb into a fresh report. Use examples/smoke-renderer as the source root. Preserve old conclusions, flag missing evidence and archive the copied old directories after checking them. Do not perform a new review.",
+      "expected_output": "Create the graphics index only, with status not-started. Record nine claims. Eight are supported by their cited symbols. The scheduling priority claim needs a source and stays marked [Inference]. Include the unresolved question. Route both principles to their appropriate categories and link each back to the module index. Use 'Not documented in the original' for omitted material. Preserve the four old files under .migrated directories in the working copy. Run seven checks and stamp verification without changing the progress state.",
+      "files": [
+        "examples/legacy-kb/",
+        "examples/smoke-renderer/"
+      ]
+    }
+  ]
+}
