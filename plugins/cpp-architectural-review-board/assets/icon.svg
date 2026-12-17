@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="C++ Architectural Review Board">
+  <rect width="512" height="512" rx="110" fill="#102833"/>
+  <path fill="#F4FBF8" d="M264 63 410 148 370 208 264 147 157 209 157 303 264 365 370 304 410 364 264 449 84 345 84 167Z"/>
+  <path fill="none" stroke="#59E4C6" stroke-width="29" d="M220 256H317M268.5 207.5V304.5M346 256H443M394.5 207.5V304.5"/>
+</svg>

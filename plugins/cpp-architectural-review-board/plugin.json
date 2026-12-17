@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cpp-architectural-review-board",
+  "version": "1.0.0",
+  "description": "Review C++ system design through real execution paths, ownership, concurrency and the cost of change.",
+  "author": {
+    "name": "gabereiser",
+    "url": "https://github.com/gabereiser"
+  },
+  "homepage": "https://github.com/gabereiser/cpp-architectural-review-board",
+  "repository": "https://github.com/gabereiser/cpp-architectural-review-board",
+  "license": "MIT",
+  "keywords": [
+    "cpp",
+    "c++",
+    "architecture",
+    "code-review",
+    "systems-programming",
+    "game-development"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "C++ Architectural Review Board",
+        "shortDescription": "Find the C++ design decisions that matter most.",
+        "longDescription": "Trace a subsystem across real calls and thread handoffs. Compare design alternatives against the same workload, cite source lines, and identify a low-risk first change. Designed for large C++ projects, including custom engines and real-time systems.",
+        "developerName": "gabereiser",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/gabereiser/cpp-architectural-review-board",
+        "defaultPrompt": [
+          "Review the architecture of this C++ project. Start with the most important design decision.",
+          "Trace one frame through our job system. Can an arena reset while a worker still holds a view?",
+          "Compare two designs for this subsystem and propose a reversible first step."
+        ],
+        "brandColor": "#0F766E",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
